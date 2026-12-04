@@ -7,7 +7,7 @@
 <title>King Auto</title>
 <meta name="description" content="King Auto — автомастерская в Нарве, Kalda tn 7b. Ремонт колёс и автомобилей. Тел. +372 5599 1501.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Poppins:wght@300;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <script>document.documentElement.className="js"</script>
 <style>
 :root{--bg:#0b0c0f;--bg2:#12141a;--card:#171a21;--line:#262b35;--text:#f1f3f7;--mute:#9aa3b2;--acc:#ff7a1a;--acc-rgb:255,122,26;--ink:#1a0e03;--hd:"Oswald","Bebas Neue","Arial Narrow",Impact,sans-serif}
@@ -181,6 +181,18 @@ section{padding:48px 0}
 body{padding-bottom:84px}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}}
+/* простой стиль: Poppins как в логотипе, без КАПСА */
+body{font-family:"Poppins",system-ui,sans-serif}
+:root{--hd:"Poppins",system-ui,sans-serif}
+h1{font-weight:800;letter-spacing:-.02em}
+h2{text-transform:none;font-weight:700;font-size:clamp(28px,4vw,40px);letter-spacing:-.01em;margin-bottom:22px}
+.eyebrow{text-transform:none;letter-spacing:0;font-size:15px;font-weight:600;color:var(--mute)}
+.eyebrow::before{display:none}
+.svcl h3,.card h3{text-transform:none;font-weight:600;font-size:19px;letter-spacing:0}
+.bigaddr{text-transform:none;font-weight:700}
+.facts b{font-weight:700}
+.row b{text-transform:none;letter-spacing:0;font-size:13px}
+.logo{letter-spacing:0}
 </style>
 </head>
 <body class="ru">
@@ -200,7 +212,6 @@ body{padding-bottom:84px}
 <div class="hero" >
 <canvas class="hbg" id="road" aria-hidden="true"></canvas><video class="hbg" autoplay muted loop playsinline preload="auto" aria-hidden="true" onerror="this.remove()" oncanplay="this.style.opacity=1" style="opacity:0;transition:opacity 1s"><source src="https://videos.pexels.com/video-files/6640866/6640866-hd_1280_720_25fps.mp4" type="video/mp4" onerror="this.parentNode.remove()"></video><div class="hshade"></div>
 <div class="wrap">
-<div class="tags reveal"><span class="tag"><span class="l ru">Автомастерская</span><span class="l et">Autoremonditöökoda</span></span><span class="tag o"><span class="l ru">Нарва</span><span class="l et">Narva</span></span></div>
 <h1 class="reveal" style="--d:.06s">King <em>Auto</em></h1>
 <p class="sub reveal" style="--d:.14s"><span class="l ru">Шиномонтаж, ремонт колёс и автомобилей.</span><span class="l et">Rehvivahetus, rataste ja autode remont.</span></p>
 <div class="cta reveal" style="--d:.22s">
@@ -221,7 +232,7 @@ body{padding-bottom:84px}
 <section id="services">
 <div class="wrap">
 <div class="eyebrow reveal"><span class="l ru">Услуги</span><span class="l et">Teenused</span></div>
-<h2 class="reveal"><span class="l ru">Что делаем</span><span class="l et">Mida teeme</span></h2>
+<h2 class="reveal"><span class="l ru">Чем занимаемся</span><span class="l et">Millega tegeleme</span></h2>
 <div class="svcl"><div class="reveal"><h3><span class="l ru">Шины и колёса</span><span class="l et">Rehvid ja rattad</span></h3><p class="l ru">Замена шин, ремонт проколов.</p><p class="l et">Rehvivahetus, torkeremont.</p></div><div class="reveal"><h3><span class="l ru">Выезд на место</span><span class="l et">Väljasõit</span></h3><p class="l ru">Замена колеса там, где вы стоите.</p><p class="l et">Rattavahetus seal, kus te olete.</p></div><div class="reveal"><h3><span class="l ru">Ремонт авто</span><span class="l et">Autoremont</span></h3><p class="l ru">Слесарные работы по легковым авто.</p><p class="l et">Sõiduautode lukksepatööd.</p></div></div>
 <p class="foot reveal"><span class="l ru">Цены — по телефону.</span><span class="l et">Hinnad — telefonil.</span></p>
 </div>
