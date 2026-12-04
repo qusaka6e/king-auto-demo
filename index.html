@@ -350,7 +350,7 @@ video.hbg::-webkit-media-controls,video.hbg::-webkit-media-controls-start-playba
 <a class="btn sticky" href="tel:+37255991501"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span class="l ru">Позвонить</span><span class="l et">Helista</span> · +372 5599 1501</a>
 
 <script>
-(function(){var v=document.querySelector("video.hbg");if(!v)return;v.muted=true;var p=v.play&&v.play();if(p&&p.catch)p.catch(function(){v.remove()})})();
+(function(){var v=document.querySelector("video.hbg");if(!v)return;v.muted=true;var p=v.play&&v.play();if(p&&p.catch)p.catch(function(){var g=function(){v.play();["touchstart","click","scroll"].forEach(function(e){removeEventListener(e,g)})};["touchstart","click","scroll"].forEach(function(e){addEventListener(e,g,{passive:true})})})})();
 function setLang(l){document.body.className=l;document.documentElement.lang=l;try{localStorage.setItem('lang',l)}catch(e){}}
 (function(){var l='ru';try{l=localStorage.getItem('lang')||((navigator.language||'').slice(0,2)==='et'?'et':'ru')}catch(e){}setLang(l==='et'?'et':'ru')})();
 (function(){var el=document.getElementById('st');if(!el)return;
