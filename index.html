@@ -20,8 +20,13 @@ a{color:inherit;text-decoration:none}
 body.ru .l.ru,body.et .l.et{display:inline}
 body.ru p.l.ru,body.et p.l.et{display:block}
 .demo{background:var(--acc);color:var(--ink);font-size:13px;font-weight:700;text-align:center;padding:7px 12px}
-header{position:sticky;top:0;z-index:30;background:rgba(11,12,15,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transition:box-shadow .3s}
-header.sc{box-shadow:0 6px 24px rgba(0,0,0,.5)}
+header{position:fixed;top:0;left:0;right:0;z-index:30;background:transparent;border-bottom:1px solid transparent;transition:background .35s,box-shadow .35s,border-color .35s}
+header.sc{background:#fff;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.logo,.logo svg.crown,.menu a,.lang button{transition:color .35s,border-color .35s}
+header.sc .logo,header.sc .logo svg.crown{color:#1f2433}
+header.sc .menu a{color:#4a4f5c}header.sc .menu a:hover{color:#1f2433}header.sc .menu a.on{color:var(--acc)}
+header.sc .lang{border-color:#d5d9e0}header.sc .lang button{color:#4a4f5c}
+.hero{padding-top:calc(var(--hh,92px) + 56px)!important}
 .nav{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
 .logo{display:flex;align-items:center;gap:10px;font:700 20px var(--hd);letter-spacing:.06em;text-transform:uppercase}
 .logo svg{width:34px;height:28px;color:var(--acc)}
@@ -32,7 +37,7 @@ header.sc{box-shadow:0 6px 24px rgba(0,0,0,.5)}
 .menu a{position:relative;padding:21px 12px;color:var(--mute);font-weight:600;font-size:14.5px;text-decoration:none;transition:color .25s;white-space:nowrap}
 .menu a:hover{color:var(--text)}.menu a.on{color:var(--acc)}
 .menu .bar{position:absolute;bottom:0;height:3px;border-radius:3px 3px 0 0;background:var(--acc);transition:left .35s cubic-bezier(.2,.7,.2,1),width .35s cubic-bezier(.2,.7,.2,1);box-shadow:0 0 12px rgba(var(--acc-rgb),.7)}
-section{scroll-margin-top:70px}
+section{scroll-margin-top:var(--hh,70px)}
 @media(max-width:1060px){.nav{flex-wrap:wrap;height:auto;padding-top:10px}.menu{order:3;width:100%;margin:0;overflow-x:auto;scrollbar-width:none}.menu::-webkit-scrollbar{display:none}.menu a{padding:12px 12px 14px}}
 .nav-r{display:flex;align-items:center;gap:10px}
 .lang{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
@@ -196,8 +201,8 @@ h2{text-transform:none;font-weight:700;font-size:clamp(28px,4vw,40px);letter-spa
 </style>
 </head>
 <body class="ru">
-<div class="demo">ДЕМО-версия сайта · Demoversioon</div>
 <header>
+<div class="demo">ДЕМО-версия сайта · Demoversioon</div>
 <div class="wrap nav">
 <a class="logo" href="#top"><svg class="crown" viewBox="25 20 770 440" fill="currentColor" aria-hidden="true"><defs><mask id="kh" maskUnits="userSpaceOnUse" x="0" y="0" width="820" height="480"><rect width="820" height="480" fill="#fff"/><circle cx="115" cy="205" r="19" fill="#000"/><circle cx="285" cy="110" r="19" fill="#000"/><circle cx="515" cy="105" r="19" fill="#000"/><circle cx="695" cy="190" r="19" fill="#000"/></mask></defs><g mask="url(#kh)"><polyline points="200,440 115,205" fill="none" stroke="currentColor" stroke-width="46" stroke-linejoin="miter" stroke-miterlimit="10"/><polyline points="115,205 262,382 285,110" fill="none" stroke="currentColor" stroke-width="46" stroke-linejoin="miter" stroke-miterlimit="10"/><polyline points="285,110 405,378 515,105" fill="none" stroke="currentColor" stroke-width="46" stroke-linejoin="miter" stroke-miterlimit="10"/><polyline points="515,105 558,382 695,190" fill="none" stroke="currentColor" stroke-width="46" stroke-linejoin="miter" stroke-miterlimit="10"/><polyline points="695,190 615,440" fill="none" stroke="currentColor" stroke-width="46" stroke-linejoin="miter" stroke-miterlimit="10"/><circle cx="115" cy="205" r="70"/><circle cx="115" cy="205" r="72" fill="none" stroke="currentColor" stroke-width="6" stroke-dasharray="3.2 3.2"/><circle cx="285" cy="110" r="70"/><circle cx="285" cy="110" r="72" fill="none" stroke="currentColor" stroke-width="6" stroke-dasharray="3.2 3.2"/><circle cx="515" cy="105" r="70"/><circle cx="515" cy="105" r="72" fill="none" stroke="currentColor" stroke-width="6" stroke-dasharray="3.2 3.2"/><circle cx="695" cy="190" r="70"/><circle cx="695" cy="190" r="72" fill="none" stroke="currentColor" stroke-width="6" stroke-dasharray="3.2 3.2"/></g></svg><span class="lt"><b>KING</b><b>AUTO</b><i>OÜ</i></span></a>
 <nav class="menu"><a href="#services"><span class="l ru">Услуги</span><span class="l et">Teenused</span></a><a href="#otzyvy"><span class="l ru">Отзывы</span><span class="l et">Arvustused</span></a><a href="#kontakt"><span class="l ru">Контакты</span><span class="l et">Kontakt</span></a><span class="bar"></span></nav>
@@ -358,7 +363,7 @@ a.href='sms:'+ph+'?&body='+encodeURIComponent(m)}
 upd();})();
 (function(){document.querySelectorAll('.tabs').forEach(function(t){t.addEventListener('click',function(ev){var e=ev.target.closest('.ch');if(!e)return;t.querySelectorAll('.ch').forEach(function(z){z.classList.toggle('on',z===e)});var w=t.parentNode;w.querySelectorAll('.pt').forEach(function(p){p.classList.toggle('on',p.dataset.k===e.dataset.k)})})})})();
 (function(){
-var hd=document.querySelector('header');addEventListener('scroll',function(){hd.classList.toggle('sc',scrollY>8)},{passive:true});
+var hd=document.querySelector('header');function hh(){document.documentElement.style.setProperty('--hh',hd.offsetHeight+'px')}hh();addEventListener('resize',hh);function sc(){hd.classList.toggle('sc',scrollY>60)}sc();addEventListener('scroll',sc,{passive:true});
 function fmt(v,d){return v.toFixed(d).replace('.',',')}
 function count(el){var to=parseFloat(el.dataset.to),d=+(el.dataset.dec||0),t0=null;function st(t){if(!t0)t0=t;var k=Math.min((t-t0)/1400,1),e=1-Math.pow(1-k,3);el.textContent=fmt(to*e,d);if(k<1)requestAnimationFrame(st)}requestAnimationFrame(st)}
 document.querySelectorAll('.card,.stat,.row,.rbox,.step,.bkq,.sum,.faq details').forEach(function(c,i){c.classList.add('reveal');c.style.setProperty('--d',((i%3)*.09)+'s')});
