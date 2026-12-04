@@ -7,7 +7,7 @@
 <title>King Auto</title>
 <meta name="description" content="King Auto — шиномонтаж легковых и грузовых авто в Нарве, Kalda 7B. Новые и б/у шины, выезд на место. Тел. +372 5599 1501.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&family=Poppins:wght@300;800&display=swap" rel="stylesheet">
 <script>document.documentElement.className="js"</script>
 <style>
 :root{--bg:#111318;--bg-rgb:17,19,24;--bg2:#181B21;--card:#20242B;--line:#2D323B;--text:#F3F4F6;--text2:#D1D5DB;--mute:#9CA3AF;--acc:#F97316;--acc-rgb:249,115,22;--acc-h:#EA580C;--ink:#111318;--hd:"Oswald","Bebas Neue","Arial Narrow",Impact,sans-serif}
@@ -198,17 +198,27 @@ section{padding:48px 0}
 body{padding-bottom:84px}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}}
-/* простой стиль: Poppins как в логотипе, без КАПСА */
-body{font-family:"Poppins",system-ui,sans-serif}
-:root{--hd:"Poppins",system-ui,sans-serif}
-h1{font-weight:800;letter-spacing:-.02em}
-h2{text-transform:none;font-weight:700;font-size:clamp(28px,4vw,40px);letter-spacing:-.01em;margin-bottom:22px}
-.eyebrow{text-transform:none;letter-spacing:0;font-size:15px;font-weight:600;color:var(--mute)}
+/* типографика: Roboto (логотип — Poppins, как на вывеске) */
+:root{--font:"Roboto",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;--hd:var(--font)}
+body{font-family:var(--font);font-weight:400;line-height:1.6}
+h1{font-weight:700;letter-spacing:-.015em;line-height:1}
+h2{text-transform:none;font-weight:700;font-size:clamp(28px,4vw,38px);line-height:1.15;letter-spacing:-.01em;margin-bottom:22px}
+.eyebrow{text-transform:none;letter-spacing:.01em;font-size:15px;font-weight:500;color:var(--mute)}
 .eyebrow::before{display:none}
-.svcl h3,.card h3{text-transform:none;font-weight:600;font-size:19px;letter-spacing:0}
-.bigaddr{text-transform:none;font-weight:700}
-.facts b{font-weight:700}
-.row b{text-transform:none;letter-spacing:0;font-size:13px}
+.svcl h3,.card h3{text-transform:none;font-weight:600;font-size:19px;line-height:1.3;letter-spacing:0}
+.svcl p,.qs p,.card p{line-height:1.55}
+.bigaddr{text-transform:none;font-weight:700;letter-spacing:-.01em}
+.bigph{font-weight:700;letter-spacing:.005em}
+.facts b,.rv1 .big{font-weight:700}
+.row b{text-transform:none;letter-spacing:.01em;font-size:13px;font-weight:500}
+.row .v{font-weight:600}
+.btn{font-weight:600;letter-spacing:.01em}
+.menu a{font-weight:500}
+.lang button{font-family:var(--font);font-weight:500}
+.sub{font-weight:400;line-height:1.5}
+.qs b{font-weight:600}
+#st{font-weight:600}
+.demo{font-weight:600}
 .logo{letter-spacing:0}
 </style>
 </head>
